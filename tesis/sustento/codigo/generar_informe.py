@@ -281,8 +281,7 @@ T(["Fecha", "Origen", "Cambio", "Justificación"], [
  ["22-12-2026", "Encargo del autor", "Ética: reglamento de la Ley 29733, supervisión humana, datos seudonimizados en la nube", "Protección de datos"],
  ["22-12-2026", "Extensión", "Se retiraron Huang 2020, Dettmers 2023 y Kesgin 2025 en la versión anterior", "Mantener 20 hojas antes de esta ampliación"],
  ["22-12-2026", "Extensión", "Los 22 antecedentes se resumieron sin quitar autores; el texto extenso pasa a la sección 16 de este informe. Se acortaron la lista de bibliotecas, el financiamiento y frases repetidas", "Dejar el proyecto en 20 hojas en total, con bibliografía y matriz"],
- ["22-12-2026", "Encargo del autor", "Los datos figuran como por solicitar: el 1 796 y las cifras de la ficha provienen de un reporte preliminar y se confirmarán con el extracto oficial", "La data aún no se ha pedido a la universidad"],
- ["22-12-2026", "Encargo del autor", "Las 1 796 fichas y los porcentajes describen una base preliminar y parcial; la completa se solicitará una vez aprobado el proyecto; n = 1 796 es previsto y basta mientras no baje de 376; en el cronograma la gestión y la solicitud pasan a enero, después de la aprobación", "Coherencia con el origen real de los datos"],
+ ["22-12-2026", "Encargo del autor", "Los datos se solicitarán formalmente con el proyecto aprobado. Se retiraron del planteamiento y de la muestra los porcentajes y el conteo de variables de la base parcial, que no tienen fuente citable; el problema local se sustenta con Escobar-Mamani y Cuentas (2024). n = 1 796 queda como tamaño previsto según información preliminar, suficiente mientras no baje de 376. En el cronograma la gestión y la solicitud pasan a enero", "Que toda cifra del proyecto tenga fuente citable"],
  ["22-12-2026", "Encargo del autor", "Validación temporal por cohortes solo si llega más de una convocatoria", "No prometer un análisis que los datos quizá no permitan"],
 ], [2.0, 3.0, 5.8, 4.7], fs=8)
 
