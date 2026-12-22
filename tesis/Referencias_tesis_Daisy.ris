@@ -927,3 +927,27 @@ SP  - e292
 DO  - 10.55873/rad.v3i1.292
 UR  - https://doi.org/10.55873/rad.v3i1.292
 ER  -
+TY  - JOUR
+TI  - On over-fitting in model selection and subsequent selection bias in performance evaluation
+PY  - 2010
+AU  - Cawley, Gavin C.
+AU  - Talbot, Nicola L. C.
+T2  - Journal of Machine Learning Research
+VL  - 11
+IS  - 70
+SP  - 2079
+EP  - 2107
+UR  - https://www.jmlr.org/papers/v11/cawley10a.html
+ER  - 
+TY  - JOUR
+TI  - Understanding equivalence and noninferiority testing
+PY  - 2011
+AU  - Walker, Esteban
+AU  - Nowacki, Amy S.
+T2  - Journal of General Internal Medicine
+VL  - 26
+IS  - 2
+SP  - 192
+EP  - 196
+DO  - 10.1007/s11606-010-1513-8
+ER  - 
