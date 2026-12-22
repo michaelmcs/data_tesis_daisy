@@ -281,12 +281,21 @@ T(["Fecha", "Origen", "Cambio", "Justificación"], [
  ["22-12-2026", "Encargo del autor", "Ética: reglamento de la Ley 29733, supervisión humana, datos seudonimizados en la nube", "Protección de datos"],
  ["22-12-2026", "Extensión", "Se retiraron Huang 2020, Dettmers 2023 y Kesgin 2025 en la versión anterior", "Mantener 20 hojas antes de esta ampliación"],
  ["22-12-2026", "Extensión", "Los 22 antecedentes se resumieron sin quitar autores; el texto extenso pasa a la sección 16 de este informe. Se acortaron la lista de bibliotecas, el financiamiento y frases repetidas", "Dejar el proyecto en 20 hojas en total, con bibliografía y matriz"],
- ["22-12-2026", "Encargo del autor", "Los datos se solicitarán formalmente con el proyecto aprobado. Se retiraron del planteamiento y de la muestra los porcentajes y el conteo de variables de la base parcial, que no tienen fuente citable; el problema local se sustenta con Escobar-Mamani y Cuentas (2024). n = 1 796 queda como tamaño previsto según información preliminar, suficiente mientras no baje de 376. En el cronograma la gestión y la solicitud pasan a enero", "Que toda cifra del proyecto tenga fuente citable"],
+ ["22-12-2026", "Encargo del autor", "Los datos se solicitarán formalmente con el proyecto aprobado. Se retiraron del planteamiento y de la muestra los porcentajes y el conteo de variables de la base parcial, que no tienen fuente citable; el problema local se sustenta con Escobar-Mamani y Cuentas (2024). n = 1 796 queda como tamaño previsto según información preliminar, suficiente mientras no baje de 376, mínimo luego recalculado en 378 con N = 20 213. En el cronograma la gestión y la solicitud pasan a enero", "Que toda cifra del proyecto tenga fuente citable"],
+ ["22-12-2026", "Encargo del autor", "Población actualizada con los reportes de matriculados: N = 20 213 en 2026-I, 20 facultades; mínimo 377.01, redondeado a 378; 1 796 es el 8.89 %, con margen de error del 2.21 %. Se retiraron las 19 facultades y 43 programas, que venían de la base parcial. El 9.17 % de Escobar-Mamani y Cuentas conserva su denominador de 18 435", "Que N y el cálculo de muestra tengan fuente"],
  ["22-12-2026", "Encargo del autor", "Validación temporal por cohortes solo si llega más de una convocatoria", "No prometer un análisis que los datos quizá no permitan"],
 ], [2.0, 3.0, 5.8, 4.7], fs=8)
 
 H("14. Decisiones resueltas y abiertas")
 P("Resueltas el 22-12-2026: el proyecto queda en 20 hojas en total, con bibliografía y matriz; la t corregida es la prueba principal y el bootstrap la comprobación; la validación anidada es la principal y la temporal por cohortes se añadirá solo si la universidad entrega más de una convocatoria. Sigue abierta la fórmula oficial del promedio ponderado, que se pedirá junto con los datos. El artículo del reglamento de la Escuela de Posgrado que fija las 20 hojas no se pudo verificar desde este entorno; el reglamento PILAR de 2018 del Vicerrectorado de Investigación fijaba 15 páginas para el PDF del proyecto, por lo que conviene confirmar el límite vigente con la coordinación del programa.")
+
+H("14.1 Matrícula por semestre, 2023-I a 2026-II", 2)
+P("Totales obtenidos sumando los totales por facultad de los reportes de estadística de estudiantes matriculados, generados el 22-12-2026. Los reportes no traen total general ni indican la oficina que los emite. Los totales por facultad coinciden con la suma de las escuelas en los ocho semestres. Las 58 filas incluyen escuelas, secciones y especialidades; algunas tienen cero matriculados. Para 2023-II el reporte da 18 364, mientras que Escobar-Mamani y Cuentas (2024) usan 18 435 con la base del historial académico; el 9.17 % se mantiene con el denominador de su artículo.")
+T(["Semestre", "Matriculados", "Facultades", "Filas con matrícula"], [
+ ["2023-I", "18 502", "20", "38"], ["2023-II", "18 364", "20", "43"], ["2024-I", "18 093", "20", "44"], ["2024-II", "18 351", "20", "52"],
+ ["2025-I", "18 927", "20", "50"], ["2025-II", "19 412", "20", "53"], ["2026-I", "20 213", "20", "56"], ["2026-II", "20 143", "20", "56"],
+], [3.0, 3.5, 3.0, 4.0])
+P("Cálculo con N = 20 213, Z = 1.96, p = q = 0.50 y e = 0.05: n = 377.01, que se redondea a 378. La muestra prevista de 1 796 equivale al 8.89 % de N, y su margen de error con corrección por población finita es del 2.21 %.")
 
 H("15. Figuras")
 figs = [
