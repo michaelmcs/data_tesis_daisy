@@ -101,11 +101,11 @@ T(["Pedido", "Decisión", "Por qué", "Para qué"], [
  ["Criterio principal: desaprobar al menos un curso; secundario: PPS < 11", "Aplicado; se analizan por separado", "PPS < 11 implica al menos un curso desaprobado: combinarlos con O sería redundante", "Evitar un desenlace compuesto mal definido"],
  ["Retirar el 70 % de créditos", "Aplicado", "No se encontró en las normas consultadas", "Que todo umbral tenga respaldo"],
  ["Predicción desde la admisión", "No aplicado tal cual; corte en el registro de la ficha", "La muestra son estudiantes de todos los semestres con ficha de la convocatoria anual, no ingresantes", "Que el momento de predicción coincida con los datos reales"],
- ["Validación temporal por cohortes", "Pendiente de dato", "Exige fichas de al menos dos convocatorias; no consta que existan", "Declararla solo si los datos la permiten"],
+ ["Validación temporal por cohortes", "Condicional: se añade solo si la universidad entrega fichas de más de una convocatoria; la principal es la validación anidada", "Los datos aún se solicitarán y no se sabe cuántas convocatorias habrá", "Declararla solo si los datos la permiten"],
  ["Fundamentación de LLM y serialización de datos", "No aplicado", "El proyecto usa TabPFN, modelo preentrenado para tablas, no un LLM", "No cambiar el alcance aprobado ni el modelo comparador real"],
  ["Margen de no inferioridad de 0.05 en AUPRC", "Aplicado como decisión metodológica, con sensibilidad 0.01 y 0.03", "La literatura no fija un margen para modelos educativos", "No presentar el margen como estándar"],
- ["IC bilateral 95 % con bootstrap pareado", "IC bilateral 95 % con t corregida; bootstrap como sensibilidad (decisión en curso con el autor)", "La t corregida incluye la variación por reentrenamiento entre particiones", "Un solo procedimiento principal coherente con la validación anidada"],
- ["15 figuras dentro del proyecto", "Generadas en la carpeta de sustento", "El proyecto tiene un límite de 20 hojas", "Respetar el formato EPG y conservar las figuras para la sustentación"],
+ ["IC bilateral 95 % con bootstrap pareado", "IC bilateral 95 % con t corregida; bootstrap como sensibilidad, aceptado por el autor", "La t corregida incluye la variación por reentrenamiento entre particiones", "Un solo procedimiento principal coherente con la validación anidada"],
+ ["15 figuras dentro del proyecto", "Generadas en la carpeta de sustento", "El proyecto tiene un límite de 20 hojas en total, con bibliografía y anexo", "Respetar el formato EPG y conservar las figuras para la sustentación"],
  ["Experimento con trayectoria previa", "No incorporado", "Reintroduce la confusión que observó el jurado entre predictores y desenlace", "Mantener el foco del título; queda como trabajo futuro"],
 ], [3.2, 3.4, 4.6, 4.2])
 
@@ -280,10 +280,13 @@ T(["Fecha", "Origen", "Cambio", "Justificación"], [
  ["22-12-2026", "Encargo del autor", "Antecedente de Escobar-Mamani y Cuentas (2024)", "Antecedente local sobre riesgo"],
  ["22-12-2026", "Encargo del autor", "Ética: reglamento de la Ley 29733, supervisión humana, datos seudonimizados en la nube", "Protección de datos"],
  ["22-12-2026", "Extensión", "Se retiraron Huang 2020, Dettmers 2023 y Kesgin 2025 en la versión anterior", "Mantener 20 hojas antes de esta ampliación"],
+ ["22-12-2026", "Extensión", "Los 22 antecedentes se resumieron sin quitar autores; el texto extenso pasa a la sección 16 de este informe. Se acortaron la lista de bibliotecas, el financiamiento y frases repetidas", "Dejar el proyecto en 20 hojas en total, con bibliografía y matriz"],
+ ["22-12-2026", "Encargo del autor", "Los datos figuran como por solicitar: el 1 796 y las cifras de la ficha provienen de un reporte preliminar y se confirmarán con el extracto oficial", "La data aún no se ha pedido a la universidad"],
+ ["22-12-2026", "Encargo del autor", "Validación temporal por cohortes solo si llega más de una convocatoria", "No prometer un análisis que los datos quizá no permitan"],
 ], [2.0, 3.0, 5.8, 4.7], fs=8)
 
-H("14. Decisiones abiertas")
-P("1. Si el límite de 20 hojas incluye la bibliografía y el anexo; el proyecto ocupa ahora 22 hojas, con el cuerpo en unas 17. 2. Si existen fichas de varias convocatorias, para decidir la validación temporal por cohortes. 3. La confirmación del procedimiento principal de no inferioridad, t corregida o bootstrap. 4. La fórmula oficial del promedio ponderado.")
+H("14. Decisiones resueltas y abiertas")
+P("Resueltas el 22-12-2026: el proyecto queda en 20 hojas en total, con bibliografía y matriz; la t corregida es la prueba principal y el bootstrap la comprobación; la validación anidada es la principal y la temporal por cohortes se añadirá solo si la universidad entrega más de una convocatoria. Sigue abierta la fórmula oficial del promedio ponderado, que se pedirá junto con los datos. El artículo del reglamento de la Escuela de Posgrado que fija las 20 hojas no se pudo verificar desde este entorno; el reglamento PILAR de 2018 del Vicerrectorado de Investigación fijaba 15 páginas para el PDF del proyecto, por lo que conviene confirmar el límite vigente con la coordinación del programa.")
 
 H("15. Figuras")
 figs = [
@@ -329,5 +332,10 @@ for ref in [
 ]:
     p = doc.add_paragraph(ref); p.paragraph_format.left_indent = Cm(1.27); p.paragraph_format.first_line_indent = Cm(-1.27)
     p.alignment = WD_ALIGN_PARAGRAPH.LEFT
+import json
+H("Anexo. Texto extenso de los antecedentes")
+P("Versión completa de los 22 antecedentes antes de resumirlos para el límite de 20 hojas. Sirve para la sustentación y para el informe final de tesis, donde no rige ese límite.")
+for a in json.loads((Path(__file__).resolve().parent / "antecedentes_extensos.json").read_text(encoding="utf8")):
+    P(a)
 doc.save(OUT)
 print("informe guardado en", OUT)
