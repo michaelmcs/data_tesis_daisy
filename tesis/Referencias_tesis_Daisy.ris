@@ -50,19 +50,6 @@ KW  - Puno
 N2  - Modela pobreza en hogares de la región Puno a partir de variables socioeconómicas de ENAHO. Aunque el desenlace no es académico, es altamente útil para la construcción conceptual de vulnerabilidad y para identificar variables territoriales, de vivienda, composición e ingreso con capacidad predictiva.
 ER  -
 TY  - THES
-TI  - Factores relacionados al rendimiento académico en estudiantes del I.S.T.P. Nazaret, Juliaca 2016
-PY  - 2019
-AU  - Jordan Romero, Naddya Valentine
-PB  - Universidad Andina Néstor Cáceres Velásquez, Perú
-T2  - Tesis de maestría
-UR  - https://alicia.concytec.gob.pe/vufind/index.php/Record/UANT_f412a42da62eb27c7065b56def3496da
-KW  - factores sociales
-KW  - factores económicos
-KW  - anemia
-KW  - rendimiento académico
-N2  - Analiza conjuntamente factores sociales, económicos y biológicos vinculados con rendimiento en educación superior de Juliaca. Es especialmente valioso porque incluye composición del hogar, convivencia, situación laboral y salud, dimensiones próximas a la vulnerabilidad propuesta.
-ER  -
-TY  - THES
 TI  - Uso de Machine Learning para predecir el rendimiento académico con factores socioeconómicos en estudiantes de los primeros semestres en una universidad de los Andes del Perú
 PY  - 2025
 AU  - Calatayud Madariaga, Esther Ruth
@@ -1029,4 +1016,12 @@ TI  - Estadística de estudiantes matriculados 2026-I
 PY  - 2026
 AU  - Universidad Nacional del Altiplano
 N1  - Reporte institucional no publicado
+ER  -
+TY  - THES
+TI  - Factores socioeconómicos y su relación con el riesgo académico en estudiantes que retomaron sus estudios por amnistía universitaria en la UNA Puno, 2024
+PY  - 2026
+AU  - Garcia Condori, Lizbeth Clarita
+PB  - Universidad Nacional del Altiplano, Perú
+T2  - Licenciatura en Trabajo Social
+UR  - https://repositorio.unap.edu.pe/handle/20.500.14082/26849
 ER  -

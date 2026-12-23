@@ -231,7 +231,7 @@ T(["Autor y año", "País", "Datos", "Desenlace", "Métodos", "Resultado princip
  ["Mendoza (2025)", "Perú, UNA Puno", "Admitidos 2023-I", "Rendimiento", "Estadística y aprendizaje automático", "Modelo predictivo", "Contexto local"],
  ["Mestas et al. (2025)", "Perú, Puno", "257 estudiantes", "Ingreso a la UNA", "Aprendizaje profundo y agrupamiento", "Predicción 58.36 % frente a 3.5 % real", "Riesgo de sobreestimación"],
  ["Mayta (2025)", "Perú, Puno", "Hogares ENAHO", "Pobreza", "Algoritmos supervisados", "Random Forest 92.11 %", "Variables del hogar"],
- ["Jordan (2019)", "Perú, Juliaca", "Instituto superior", "Rendimiento", "Chi cuadrado", "Asociación con hogar y anemia", "Dimensión de salud"],
+ ["Garcia (2026)", "Perú, UNA Puno", "199 estudiantes de amnistía, 2024", "Riesgo académico", "Correlacional, encuesta, Spearman", "ρ = 0.200, p = 0.005", "Vínculo entre vulnerabilidad y riesgo en la misma universidad"],
 ], [2.6, 1.6, 2.2, 1.8, 2.4, 2.6, 2.6], fs=7.5)
 P("Vacío de conocimiento. En la literatura revisada no se encontraron evaluaciones de adaptación eficiente de parámetros sobre modelos preentrenados para tablas en la predicción del riesgo académico. Esto no prueba que no existan: la búsqueda no fue exhaustiva en todas las bases, por lo que el proyecto no afirma ser el primero.")
 
@@ -283,15 +283,16 @@ T(["Fecha", "Origen", "Cambio", "Justificación"], [
  ["22-12-2026", "Extensión", "Los 22 antecedentes se resumieron sin quitar autores; el texto extenso pasa a la sección 16 de este informe. Se acortaron la lista de bibliotecas, el financiamiento y frases repetidas", "Dejar el proyecto en 20 hojas en total, con bibliografía y matriz"],
  ["22-12-2026", "Encargo del autor", "Los datos se solicitarán formalmente con el proyecto aprobado. Se retiraron del planteamiento y de la muestra los porcentajes y el conteo de variables de la base parcial, que no tienen fuente citable; el problema local se sustenta con Escobar-Mamani y Cuentas (2024). n = 1 796 queda como tamaño previsto según información preliminar, suficiente mientras no baje de 376, mínimo luego recalculado en 378 con N = 20 213. En el cronograma la gestión y la solicitud pasan a enero", "Que toda cifra del proyecto tenga fuente citable"],
  ["22-12-2026", "Encargo del autor", "Población actualizada con los reportes de matriculados: N = 20 213 en 2026-I, 20 facultades; mínimo 377.01, redondeado a 378; 1 796 es el 8.89 %, con margen de error del 2.21 %. Se retiraron las 19 facultades y 43 programas, que venían de la base parcial. El 9.17 % de Escobar-Mamani y Cuentas conserva su denominador de 18 435", "Que N y el cálculo de muestra tengan fuente"],
+ ["23-12-2026", "Encargo del autor", "Jordan (2019) reemplazado por Garcia (2026), antecedente local sobre factores socioeconómicos y riesgo académico; artículo de la EPG sobre las 20 hojas registrado", "Evitar una referencia no verificable"],
  ["23-12-2026", "Pendientes", "Verificación de antecedentes (sección 14.2); «criterios discrecionales» reemplazado por «no se ha documentado un instrumento», en resumen, abstract y planteamiento; .ris con las 69 referencias", "Que cada afirmación tenga respaldo"],
  ["22-12-2026", "Encargo del autor", "Validación temporal por cohortes solo si llega más de una convocatoria", "No prometer un análisis que los datos quizá no permitan"],
 ], [2.0, 3.0, 5.8, 4.7], fs=8)
 
 H("14. Decisiones resueltas y abiertas")
-P("Resueltas el 22-12-2026: el proyecto queda en 20 hojas en total, con bibliografía y matriz; la t corregida es la prueba principal y el bootstrap la comprobación; la validación anidada es la principal y la temporal por cohortes se añadirá solo si la universidad entrega más de una convocatoria. Sigue abierta la fórmula oficial del promedio ponderado, que se pedirá junto con los datos. El artículo del reglamento de la Escuela de Posgrado que fija las 20 hojas no se pudo verificar desde este entorno; el reglamento PILAR de 2018 del Vicerrectorado de Investigación fijaba 15 páginas para el PDF del proyecto, por lo que conviene confirmar el límite vigente con la coordinación del programa.")
+P("Resueltas el 22-12-2026: el proyecto queda en 20 hojas en total, con bibliografía y matriz; la t corregida es la prueba principal y el bootstrap la comprobación; la validación anidada es la principal y la temporal por cohortes se añadirá solo si la universidad entrega más de una convocatoria. Sigue abierta la fórmula oficial del promedio ponderado, que se pedirá junto con los datos. El autor ubicó el sustento del límite: la Resolución Directoral N.° 0450-2020-DG-EPG-UNA-PUNO, del 8 de junio de 2020, que aprueba el Reglamento General de Investigación de la plataforma PILAR; su capítulo V, artículo 3, pide el proyecto en PDF «con un máximo de 20 páginas cumpliendo el formato». El texto no dice si la bibliografía y los anexos cuentan, por lo que se mantienen dentro de las 20 hojas.")
 
 H("14.1 Matrícula por semestre, 2023-I a 2026-II", 2)
-P("Totales obtenidos sumando los totales por facultad de los reportes de estadística de estudiantes matriculados, generados el 22-12-2026. Los reportes no traen total general ni indican la oficina que los emite. Los totales por facultad coinciden con la suma de las escuelas en los ocho semestres. Las 58 filas incluyen escuelas, secciones y especialidades; algunas tienen cero matriculados. Para 2023-II el reporte da 18 364, mientras que Escobar-Mamani y Cuentas (2024) usan 18 435 con la base del historial académico; el 9.17 % se mantiene con el denominador de su artículo.")
+P("Totales obtenidos sumando los totales por facultad de los reportes de estadística de estudiantes matriculados, generados el 22-12-2026. Los reportes no traen total general ni indican la oficina que los emite. Los totales por facultad coinciden con la suma de las escuelas en los ocho semestres. Las 58 filas incluyen escuelas, secciones y especialidades; algunas tienen cero matriculados. Para 2023-II el reporte da 18 364, mientras que Escobar-Mamani y Cuentas (2024) usan 18 435 con la base del historial académico; el 9.17 % se mantiene con el denominador de su artículo. El autor encontró en el Portal de Transparencia un reporte oficial de 2024-II con 18 348 matriculados, mientras que el reporte usado aquí suma 18 351; en el portal solo se ubicaron publicados los reportes hasta 2023-II, no el de 2026-I.")
 T(["Semestre", "Matriculados", "Facultades", "Filas con matrícula"], [
  ["2023-I", "18 502", "20", "38"], ["2023-II", "18 364", "20", "43"], ["2024-I", "18 093", "20", "44"], ["2024-II", "18 351", "20", "52"],
  ["2025-I", "18 927", "20", "50"], ["2025-II", "19 412", "20", "53"], ["2026-I", "20 213", "20", "56"], ["2026-II", "20 143", "20", "56"],
@@ -309,9 +310,10 @@ T(["Antecedente", "Resultado", "Cambio"], [
  ["Salas y Caldas (2024)", "El resumen no da 3 513 observaciones, 132 variables ni cohortes; no se pudo abrir el texto completo", "Se retiraron esas cifras"],
  ["Barzola (2019)", "Es una propuesta; no reporta la conclusión atribuida", "Antecedente reescrito"],
  ["Quintana (2023), Calatayud (2025), Anahua (2024)", "Corregidos en noviembre", "Ninguno"],
- ["Huerta (2020)", "El repositorio de la UNASAM bloquea el acceso automatizado", "Sin verificar; pedir el PDF"],
- ["Jordan (2019)", "El enlace de la referencia llevaba a otro trabajo y no se encontró el registro correcto", "Se quitó el enlace; pedir el PDF o reemplazarlo"],
- ["Huanca (2017), Quito (2020)", "Referencias sin enlace", "Sin verificar"],
+ ["Huerta (2020)", "El autor localizó el registro en CONCYTEC: Tirzah Georgina Huerta Tamayo, UNASAM; falta confirmar el año en la portada", "Se conserva"],
+ ["Jordan (2019)", "No se encontró la tesis citada; el enlace llevaba a otro trabajo", "Reemplazado por Garcia (2026), verificado en el repositorio de la UNA"],
+ ["Quito (2020)", "Verificado por el autor en el repositorio de la Universidad San Pedro: 156 estudiantes, Pearson 0.824", "Se conserva"],
+ ["Huanca (2017)", "Registro localizado por el autor en ALICIA; PDF no revisado", "Se conserva"],
 ], [5.5, 6.0, 4.5])
 
 H("15. Figuras")
