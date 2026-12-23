@@ -216,15 +216,15 @@ T(["Autor y año", "País", "Datos", "Desenlace", "Métodos", "Resultado princip
  ["Le Quy (2024)", "Varios", "Conjuntos educativos", "Diversos", "Métodos con equidad", "Resultados desiguales entre subgrupos", "Equidad como propiedad del sistema"],
  ["Setiawan et al. (2026)", "Revisión", "70 estudios", "Estatus académico", "Revisión sistemática", "La exactitud sola es insuficiente", "Métricas de clase minoritaria"],
  ["Vaarma y Li (2024)", "Finlandia", "Una universidad", "Abandono", "Tres modelos mensuales", "Importancia variable en el tiempo", "Diseño longitudinal"],
- ["Barzola (2019)", "Ecuador", "Cohortes 2016-II a 2018-I", "Rendimiento", "Regresión y segmentación", "Modelo de pronóstico temprano", "Variables socioeconómicas al ingreso"],
+ ["Barzola (2019)", "Ecuador, ESPOL", "Ingresantes 2016-II a 2018-I", "Rendimiento", "Regresión lineal múltiple y CHAID", "Modelo propuesto para la consejería", "Variables socioeconómicas al ingreso"],
  ["Navarrete (2024)", "Perú", "2 979 de 6 022", "Rendimiento", "Red neuronal con ficha socioeconómica", "Errores no significativos", "Antecedente más próximo"],
- ["Salas y Caldas (2024)", "Perú", "3 513 observaciones, 132 variables", "Rendimiento", "Comparación de algoritmos", "Random Forest entre los mejores", "Modelos con registros integrados"],
+ ["Salas y Caldas (2024)", "Perú, PUCP", "Datos administrativos y censales", "Rendimiento", "Aprendizaje automático", "Ensambles de árboles, en especial Random Forest; modelo de diez características", "Modelos con registros integrados"],
  ["Calatayud (2025)", "Perú, Puno", "Estudiantes de Matemática Básica", "Rendimiento", "Algoritmos supervisados", "CatBoost 80.97 %", "Factores socioeconómicos predictivos"],
  ["Quintana (2023)", "Perú", "329 casos", "Deserción", "CRISP-DM, cuatro algoritmos", "Árbol de decisión 76 %", "Variables de hogar y vivienda"],
  ["Anahua (2024)", "Perú", "400 registros", "Deserción", "Cuatro algoritmos", "Árbol de decisión destacado", "Seguimiento institucional"],
  ["Flores et al. (2022)", "Perú", "4 365 registros", "Deserción", "SMOTE y ocho algoritmos", "Random Forest, AUC 0.99", "Balanceo de clases"],
  ["Gutierrez-Pachas et al. (2023)", "Latinoamérica", "Seis departamentos, 13 años", "Abandono y momento", "Clasificación y supervivencia", "Heterogeneidad por departamento", "Equidad y temporalidad"],
- ["Polo (2024)", "Perú", "500 registros", "Deserción", "Ensambles", "Ensambles superiores", "Comparadores de ensamble"],
+ ["Polo (2024)", "Perú, Trujillo", "500 registros, 2012 a 2021", "Deserción", "CRISP-DM, cuatro algoritmos y ensamble por votación, partición 80 y 20", "Confiabilidad del 93 %, igual a dos modelos individuales", "Comparadores de ensamble"],
  ["Caselli (2021)", "Perú", "Sin dato", "Seguimiento académico", "Redes neuronales", "Precisión 98.97 %", "Aprendizaje profundo condicionado por datos"],
  ["Huerta (2020)", "Perú", "Beneficiarios de becas", "Rendimiento", "Documental, entrevista, encuesta", "Influencia socioeconómica directa", "Apoyo social y rendimiento"],
  ["Escobar-Mamani y Cuentas (2024)", "Perú, UNA Puno", "18 435 matriculados 2023-II", "Riesgo institucional", "Descriptivo e inferencial", "1 690 en riesgo, 9.17 %; 80.06 % varones", "Línea base local; contraste con el riesgo temprano"],
@@ -283,6 +283,7 @@ T(["Fecha", "Origen", "Cambio", "Justificación"], [
  ["22-12-2026", "Extensión", "Los 22 antecedentes se resumieron sin quitar autores; el texto extenso pasa a la sección 16 de este informe. Se acortaron la lista de bibliotecas, el financiamiento y frases repetidas", "Dejar el proyecto en 20 hojas en total, con bibliografía y matriz"],
  ["22-12-2026", "Encargo del autor", "Los datos se solicitarán formalmente con el proyecto aprobado. Se retiraron del planteamiento y de la muestra los porcentajes y el conteo de variables de la base parcial, que no tienen fuente citable; el problema local se sustenta con Escobar-Mamani y Cuentas (2024). n = 1 796 queda como tamaño previsto según información preliminar, suficiente mientras no baje de 376, mínimo luego recalculado en 378 con N = 20 213. En el cronograma la gestión y la solicitud pasan a enero", "Que toda cifra del proyecto tenga fuente citable"],
  ["22-12-2026", "Encargo del autor", "Población actualizada con los reportes de matriculados: N = 20 213 en 2026-I, 20 facultades; mínimo 377.01, redondeado a 378; 1 796 es el 8.89 %, con margen de error del 2.21 %. Se retiraron las 19 facultades y 43 programas, que venían de la base parcial. El 9.17 % de Escobar-Mamani y Cuentas conserva su denominador de 18 435", "Que N y el cálculo de muestra tengan fuente"],
+ ["23-12-2026", "Pendientes", "Verificación de antecedentes (sección 14.2); «criterios discrecionales» reemplazado por «no se ha documentado un instrumento», en resumen, abstract y planteamiento; .ris con las 69 referencias", "Que cada afirmación tenga respaldo"],
  ["22-12-2026", "Encargo del autor", "Validación temporal por cohortes solo si llega más de una convocatoria", "No prometer un análisis que los datos quizá no permitan"],
 ], [2.0, 3.0, 5.8, 4.7], fs=8)
 
@@ -296,6 +297,22 @@ T(["Semestre", "Matriculados", "Facultades", "Filas con matrícula"], [
  ["2025-I", "18 927", "20", "50"], ["2025-II", "19 412", "20", "53"], ["2026-I", "20 213", "20", "56"], ["2026-II", "20 143", "20", "56"],
 ], [3.0, 3.5, 3.0, 4.0])
 P("Cálculo con N = 20 213, Z = 1.96, p = q = 0.50 y e = 0.05: n = 377.01, que se redondea a 378. La muestra prevista de 1 796 equivale al 8.89 % de N, y su margen de error con corrección por población finita es del 2.21 %.")
+
+H("14.2 Verificación de los antecedentes contra sus fuentes", 2)
+P("Revisión del 23-12-2026. Se leyó el resumen oficial y, cuando hizo falta, el texto completo. Se corrigió lo que la fuente no confirma.")
+T(["Antecedente", "Resultado", "Cambio"], [
+ ["Matz et al. (2023), Woodruff (2026), Valente (2024), Le Quy (2024), Setiawan et al. (2026), Vaarma y Li (2024)", "Confirmados con el resumen oficial", "Ninguno"],
+ ["Navarrete (2024), Caselli (2021), Mendoza (2025), Mayta (2025)", "Confirmados con el resumen del repositorio", "Ninguno"],
+ ["Flores et al. (2022), Gutierrez-Pachas et al. (2023)", "Confirmados con el texto completo", "Ninguno"],
+ ["Mestas et al. (2025)", "Cifras confirmadas; el resumen no menciona CRISP-DM", "Se cambió por minería de datos y agrupamiento jerárquico"],
+ ["Polo (2024)", "No usó validación cruzada sino partición 80 y 20; el ensamble igualó, no superó, a dos modelos; no habla de desbalance; el título de la referencia no coincidía", "Antecedente y referencia corregidos"],
+ ["Salas y Caldas (2024)", "El resumen no da 3 513 observaciones, 132 variables ni cohortes; no se pudo abrir el texto completo", "Se retiraron esas cifras"],
+ ["Barzola (2019)", "Es una propuesta; no reporta la conclusión atribuida", "Antecedente reescrito"],
+ ["Quintana (2023), Calatayud (2025), Anahua (2024)", "Corregidos en noviembre", "Ninguno"],
+ ["Huerta (2020)", "El repositorio de la UNASAM bloquea el acceso automatizado", "Sin verificar; pedir el PDF"],
+ ["Jordan (2019)", "El enlace de la referencia llevaba a otro trabajo y no se encontró el registro correcto", "Se quitó el enlace; pedir el PDF o reemplazarlo"],
+ ["Huanca (2017), Quito (2020)", "Referencias sin enlace", "Sin verificar"],
+], [5.5, 6.0, 4.5])
 
 H("15. Figuras")
 figs = [

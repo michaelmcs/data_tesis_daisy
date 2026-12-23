@@ -202,7 +202,7 @@ KW  - equity
 N2  - Analiza deserción como clasificación y como tiempo hasta el abandono usando información académica, demográfica y socioeconómica de seis departamentos durante trece años, incorporando además análisis por grupos y equidad.
 ER  -
 TY  - THES
-TI  - Modelo predictivo de deserción estudiantil mediante machine learning en educación superior tecnológica pública
+TI  - Modelo predictivo basado en Machine Learning Supervised y la deserción estudiantil en centros de Educación Superior Tecnológicos Públicos de la región la Libertad
 PY  - 2024
 AU  - Polo Romero, Víctor Jaime
 PB  - Universidad Nacional del Santa, Perú
@@ -264,19 +264,6 @@ KW  - engagement
 KW  - machine learning
 KW  - higher education
 N2  - Predice abandono después del primer semestre combinando variables institucionales sociodemográficas/económicas con trazas de participación y experiencia universitaria en múltiples instituciones.
-ER  -
-TY  - THES
-TI  - Factores socioeconómicos y pedagógicos que inciden en el rendimiento académico de los estudiantes de la Carrera de Farmacia, UCAN-Chinandega, primer trimestre 2017
-PY  - 2018
-AU  - Morales Ferrufino, Donald José
-PB  - Universidad Nacional Autónoma de Nicaragua, Managua
-T2  - Tesis de maestría
-UR  - https://repositorio.unan.edu.ni/id/eprint/9011/
-KW  - factores socioeconómicos
-KW  - factores pedagógicos
-KW  - rendimiento académico
-KW  - Farmacia
-N2  - Integra condiciones socioeconómicas y pedagógicas en estudiantes universitarios de Farmacia, usando información de estudiantes y docentes.
 ER  -
 TY  - JOUR
 TI  - Predicting student dropouts with machine learning: An empirical study in Finnish higher education
@@ -390,24 +377,6 @@ KW  - transformers
 N2  - Trabajo base de LoRA: congela los pesos del modelo preentrenado e introduce matrices entrenables de bajo rango en capas seleccionadas. Esto reduce memoria y parámetros específicos por tarea.
 ER  -
 TY  - CPAPER
-TI  - QLoRA: Efficient Finetuning of Quantized LLMs
-PY  - 2023
-AU  - Dettmers, Tim
-AU  - Pagnoni, Artidoro
-AU  - Holtzman, Ari
-AU  - Zettlemoyer, Luke
-JF  - NeurIPS 2023
-DO  - 10.52202/075280-0441
-M3  - arXiv:2305.14314
-UR  - https://proceedings.neurips.cc/paper_files/paper/2023/hash/1feb87871436031bdc0f2beaa62a049b-Abstract.html
-KW  - QLoRA
-KW  - quantization
-KW  - LoRA
-KW  - NF4
-KW  - efficient fine-tuning
-N2  - Combina cuantización a 4 bits con LoRA para reducir drásticamente memoria durante el ajuste fino mientras el modelo base permanece congelado.
-ER  -
-TY  - CPAPER
 TI  - Parameter-Efficient Transfer Learning for NLP
 PY  - 2019
 AU  - Houlsby, Neil
@@ -518,22 +487,6 @@ KW  - small data
 KW  - classification
 KW  - regression
 N2  - Versión moderna de TabPFN presentada como foundation model tabular. Amplía escala, tareas y capacidades e incorpora posibilidades de fine-tuning, embeddings, generación y explicación.
-ER  -
-TY  - JOUR
-TI  - TabTransformer: Tabular Data Modeling Using Contextual Embeddings
-PY  - 2020
-AU  - Huang, Xin
-AU  - Khetan, Ashish
-AU  - Cvitkovic, Milan
-AU  - Karnin, Zohar
-JF  - arXiv / deep tabular learning
-M3  - arXiv:2012.06678
-UR  - https://arxiv.org/abs/2012.06678
-KW  - TabTransformer
-KW  - contextual embeddings
-KW  - tabular data
-KW  - self-attention
-N2  - Propone un transformer que contextualiza embeddings de variables categóricas para modelado tabular supervisado y semi-supervisado.
 ER  -
 TY  - CPAPER
 TI  - Why do tree-based models still outperform deep learning on typical tabular data?
@@ -678,27 +631,6 @@ KW  - proxy means test
 KW  - social protection
 KW  - targeting
 N2  - Analiza cómo sesgos de datos en modelos de focalización de programas sociales pueden ocultar pérdidas de bienestar y perjudicar de forma desigual a determinados hogares.
-ER  -
-TY  - JOUR
-TI  - Beyond Performance: Explaining and Ensuring Fairness in Student Academic Performance Prediction with Machine Learning
-PY  - 2025
-AU  - Kesgin, Kadir
-AU  - Kiraz, Salih
-AU  - Kosunalp, Selahattin
-AU  - Stoycheva, Bozhana
-JF  - Applied Sciences
-VL  - 15
-IS  - 15
-SP  - 8409
-DO  - 10.3390/app15158409
-UR  - https://www.mdpi.com/2076-3417/15/15/8409
-KW  - student performance prediction
-KW  - XAI
-KW  - SHAP
-KW  - fairness
-KW  - SMOTE
-KW  - educational data mining
-N2  - Integra predicción, balanceo, XAI y fairness en un mismo pipeline para rendimiento estudiantil y analiza sesgo respecto de variables sensibles, incluidas algunas socioeconómicas.
 ER  -
 TY  - JOUR
 TI  - Evaluating ensemble models for fair and interpretable prediction in higher education using multimodal data
@@ -938,7 +870,8 @@ IS  - 70
 SP  - 2079
 EP  - 2107
 UR  - https://www.jmlr.org/papers/v11/cawley10a.html
-ER  - 
+ER  -
+ 
 TY  - JOUR
 TI  - Understanding equivalence and noninferiority testing
 PY  - 2011
@@ -950,4 +883,150 @@ IS  - 2
 SP  - 192
 EP  - 196
 DO  - 10.1007/s11606-010-1513-8
-ER  - 
+ER  -
+TY  - JOUR
+TI  - A coefficient of agreement for nominal scales
+PY  - 1960
+AU  - Cohen, J.
+JF  - Educational and Psychological Measurement
+VL  - 20
+IS  - 1
+SP  - 37
+EP  - 46
+DO  - 10.1177/001316446002000104
+ER  -
+TY  - CONF
+TI  - The relationship between precision-recall and ROC curves
+PY  - 2006
+AU  - Davis, J.
+AU  - Goadrich, M.
+T2  - Proceedings of the 23rd International Conference on Machine Learning
+SP  - 233
+EP  - 240
+PB  - ACM
+DO  - 10.1145/1143844.1143874
+ER  -
+TY  - JOUR
+TI  - Situación académica de estudiantes con matrícula regular y en riesgo académico en la Universidad Nacional del Altiplano, 2023-II
+PY  - 2024
+AU  - Escobar-Mamani, F.
+AU  - Cuentas Yupanqui, S. R.
+JF  - Journal of Humanities Titicaca
+VL  - 3
+IS  - 1
+SP  - 66
+EP  - 88
+DO  - 10.70123/jht.7
+ER  -
+TY  - RPRT
+TI  - Non-inferiority clinical trials to establish effectiveness: Guidance for industry
+PY  - 2016
+AU  - Food and Drug Administration
+PB  - U.S. Department of Health and Human Services
+UR  - https://www.fda.gov/regulatory-information/search-fda-guidance-documents/non-inferiority-clinical-trials
+ER  -
+TY  - BOOK
+TI  - Finding groups in data: An introduction to cluster analysis
+PY  - 1990
+AU  - Kaufman, L.
+AU  - Rousseeuw, P. J.
+PB  - John Wiley & Sons
+DO  - 10.1002/9780470316801
+ER  -
+TY  - JOUR
+TI  - Leakage and the reproducibility crisis in machine-learning-based science
+PY  - 2023
+AU  - Kapoor, S.
+AU  - Narayanan, A.
+JF  - Patterns
+VL  - 4
+IS  - 9
+SP  - 100804
+DO  - 10.1016/j.patter.2023.100804
+ER  -
+TY  - STAT
+TI  - Ley N.° 30220, Ley Universitaria
+PY  - 2014
+AU  - Congreso de la República del Perú
+N1  - Edición oficial del Ministerio de Justicia y Derechos Humanos, 2023
+UR  - https://cdn.www.gob.pe/uploads/document/file/5639775/4994649-29-12-23_libroleyuniversitaria-final.pdf
+ER  -
+TY  - JOUR
+TI  - Note on the sampling error of the difference between correlated proportions or percentages
+PY  - 1947
+AU  - McNemar, Q.
+JF  - Psychometrika
+VL  - 12
+IS  - 2
+SP  - 153
+EP  - 157
+DO  - 10.1007/BF02295996
+ER  -
+TY  - STAT
+TI  - Decreto Supremo N.° 016-2024-JUS, que aprueba el Reglamento de la Ley N.° 29733, Ley de Protección de Datos Personales
+PY  - 2024
+AU  - Ministerio de Justicia y Derechos Humanos
+UR  - https://www.gob.pe/institucion/anpd/normas-legales/6554453-n-016-2024-jus
+ER  -
+TY  - JOUR
+TI  - Inference for the generalization error
+PY  - 2003
+AU  - Nadeau, C.
+AU  - Bengio, Y.
+JF  - Machine Learning
+VL  - 52
+IS  - 3
+SP  - 239
+EP  - 281
+DO  - 10.1023/A:1024068626366
+ER  -
+TY  - JOUR
+TI  - A simulation study of the number of events per variable in logistic regression analysis
+PY  - 1996
+AU  - Peduzzi, P.
+AU  - Concato, J.
+AU  - Kemper, E.
+AU  - Holford, T. R.
+AU  - Feinstein, A. R.
+JF  - Journal of Clinical Epidemiology
+VL  - 49
+IS  - 12
+SP  - 1373
+EP  - 1379
+DO  - 10.1016/S0895-4356(96)00236-3
+ER  -
+TY  - JOUR
+TI  - The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets
+PY  - 2015
+AU  - Saito, T.
+AU  - Rehmsmeier, M.
+JF  - PLOS ONE
+VL  - 10
+IS  - 3
+SP  - e0118432
+DO  - 10.1371/journal.pone.0118432
+ER  -
+TY  - GOVDOC
+TI  - Reglamento de evaluación del aprendizaje 2021 (Resolución Rectoral N.° 2359-2021-R-UNA)
+PY  - 2021
+AU  - Universidad Nacional del Altiplano
+UR  - https://transparencia.unap.edu.pe/web/wp-content/uploads/2022/11/RR-2359-2021-R-UNA-con-REGLAMENTO-2.pdf
+ER  -
+TY  - GOVDOC
+TI  - Estatuto Universidad Nacional del Altiplano 2023
+PY  - 2023
+AU  - Universidad Nacional del Altiplano
+UR  - https://transparencia.unap.edu.pe/web/wp-content/uploads/2023/12/ESTATUTO-2023-UNA-PUNO.pdf
+ER  -
+TY  - GOVDOC
+TI  - Reglamento de matrícula del sistema curricular flexible por competencias (Resolución Rectoral N.° 0974-2025-R-UNA)
+PY  - 2025
+AU  - Universidad Nacional del Altiplano
+UR  - https://transparencia.unap.edu.pe/web/wp-content/uploads/2025/04/RR-0974-2025-R-UNA-con-REGLAMENTO.pdf
+ER  -
+TY  - RPRT
+TI  - Estadística de estudiantes matriculados 2026-I
+PY  - 2026
+AU  - Universidad Nacional del Altiplano
+N1  - Reporte institucional no publicado
+ER  -
